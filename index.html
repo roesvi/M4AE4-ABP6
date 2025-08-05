@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine Nova - Reservas</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="cine-title">
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="poster avatar"></div>
+                    <div class="poster avengers"></div>
+                    <div class="poster starwars"></div>
+                    <div class="poster jurassic"></div>
+                    <div class="poster spiderman"></div>
+                    <div class="poster batman"></div>
+                    <div class="poster guardians"></div>
+                    <div class="poster thor"></div>
+                    <div class="poster blackpanther"></div>
+                    <div class="poster doctorstrange"></div>
+                    
+                    <div class="poster avatar"></div>
+                    <div class="poster avengers"></div>
+                    <div class="poster starwars"></div>
+                    <div class="poster jurassic"></div>
+                    <div class="poster spiderman"></div>
+                    <div class="poster batman"></div>
+                    <div class="poster guardians"></div>
+                    <div class="poster thor"></div>
+                    <div class="poster blackpanther"></div>
+                    <div class="poster doctorstrange"></div>
+                </div>
+            </div>
+            <h1 class="cine-name">CINE NOVA</h1>
+        </div>
+        <div class="container">
+            <h1>Sistema de Reservas de Asientos online </h1>
+            <div class="user-info">
+                <label for="username">Nombre de usuario:</label>
+                <input type="text" id="username" placeholder="Ingresa tu nombre">
+            </div>
+
+            <div class="movie-selector">
+                <label for="movie">Selecciona una película:</label>
+                <select id="movie">
+                    <option value="">-- Selecciona --</option>
+                    <option value="sala1">Sala 1: Avatar 3: The Seed Bearer</option>
+                    <option value="sala2">Sala 2: Avengers: Secret Wars</option>
+                    <option value="sala3">Sala 3: Star Wars: Dawn of the Jedi</option>
+                    <option value="sala4">Sala 4: Jurassic World: Rebirth</option>
+                </select>
+            </div>
+
+            <div class="screen">PANTALLA</div>
+
+            <div class="seats-container" id="seats-container">
+                <!-- Asientos se generarán dinámicamente -->
+            </div>
+
+            <div class="controls">
+                <button id="reserve-btn" disabled>Reservar Asiento</button>
+                <button id="cancel-btn" disabled>Cancelar Reserva</button>
+                <button id="show-reservations-btn" disabled>Mis Reservas</button>
+            </div>
+
+            <div id="message" class="message"></div>
+
+            <div id="user-reservations" class="user-reservations"></div>
+        </div>
+    </div>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
